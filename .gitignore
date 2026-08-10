@@ -1,0 +1,58 @@
+# ===== SECRETS & ENVIRONMENT =====
+.env
+.env.local
+.env.*.local
+*.pfx
+*.p12
+
+# ===== .NET / ASP.NET CORE =====
+backend/bin/
+backend/obj/
+backend/**/.vs/
+backend/**/*.user
+backend/**/*.suo
+*.DotSettings.user
+backend/TestResults/
+backend/coverage/
+backend/**/.DS_Store
+
+# EF Core migrations snapshots (keep migrations, ignore model snapshots if desired)
+# Uncomment below to ignore auto-generated snapshots:
+# backend/**/Migrations/*Snapshot.cs
+
+# ===== NODE / NEXT.JS =====
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.cache/
+frontend/.turbo/
+frontend/.vercel/
+frontend/coverage/
+frontend/dist/
+
+# ===== DOCKER =====
+# Ignore local overrides but keep docker-compose.yml committed
+docker-compose.override.yml
+
+# ===== MACOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# ===== IDE =====
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# ===== LOGS =====
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
